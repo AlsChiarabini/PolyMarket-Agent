@@ -1,0 +1,33 @@
+2026-03-22 21:07:03,839 [INFO] __main__: Loaded model v_20260320_115723_09989494
+2026-03-22 21:07:03,839 [INFO] __main__: Running trading cycle (paper mode)...
+2026-03-22 21:07:05,414 [INFO] src.agents.scout: Scout: 1605 markets fetched, 109 passed filters
+2026-03-22 21:07:15,527 [INFO] src.agents.risk: Risk APPROVED [SHORT]: Will Arsenal win the 2025–26 English Premier Leagu | stake=1.74 | edge=-0.218 (16.2 std)
+2026-03-22 21:07:15,528 [INFO] src.agents.executor: [PAPER] BUY NO: Will Arsenal win the 2025–26 English Premier Leagu | stake=1.74 | prob=0.667+/-0.013
+2026-03-22 21:07:15,689 [INFO] src.agents.risk: Risk APPROVED [SHORT]: Will Crude Oil (CL) hit (HIGH) $100 by end of Marc | stake=1.23 | edge=-0.160 (8.3 std)
+2026-03-22 21:07:15,691 [INFO] src.agents.executor: [PAPER] BUY NO: Will Crude Oil (CL) hit (HIGH) $100 by end of Marc | stake=1.23 | prob=0.667+/-0.019
+2026-03-22 21:07:15,813 [INFO] src.agents.risk: Risk APPROVED [SHORT]: Will Bitcoin reach $80,000 by December 31, 2026? | stake=1.58 | edge=-0.192 (6.5 std)
+2026-03-22 21:07:15,815 [INFO] src.agents.executor: [PAPER] BUY NO: Will Bitcoin reach $80,000 by December 31, 2026? | stake=1.58 | prob=0.533+/-0.030
+2026-03-22 21:07:15,958 [INFO] src.agents.risk: Risk APPROVED [SHORT]: Will Bitcoin dip to $55,000 by December 31, 2026? | stake=2.27 | edge=-0.417 (5.7 std)
+2026-03-22 21:07:15,960 [INFO] src.agents.executor: [PAPER] BUY NO: Will Bitcoin dip to $55,000 by December 31, 2026? | stake=2.27 | prob=0.303+/-0.073
+2026-03-22 21:07:16,084 [INFO] src.agents.risk: Risk APPROVED [SHORT]: US x Iran ceasefire by December 31? | stake=1.09 | edge=-0.157 (3.8 std)
+2026-03-22 21:07:16,085 [INFO] src.agents.executor: [PAPER] BUY NO: US x Iran ceasefire by December 31? | stake=1.09 | prob=0.533+/-0.041
+2026-03-22 21:07:16,246 [INFO] src.agents.risk: Risk APPROVED [SHORT]: New Playboi Carti Album before GTA VI? | stake=1.17 | edge=-0.182 (3.7 std)
+2026-03-22 21:07:16,248 [INFO] src.agents.executor: [PAPER] BUY NO: New Playboi Carti Album before GTA VI? | stake=1.17 | prob=0.533+/-0.049
+2026-03-22 21:07:16,411 [INFO] src.agents.risk: Risk APPROVED [SHORT]: US forces enter Iran by December 31? | stake=2.05 | edge=-0.402 (3.6 std)
+2026-03-22 21:07:16,413 [INFO] src.agents.executor: [PAPER] BUY NO: US forces enter Iran by December 31? | stake=2.05 | prob=0.303+/-0.112
+2026-03-22 21:07:16,520 [INFO] src.agents.risk: Risk APPROVED [SHORT]: Will TISZA – Respect and Freedom Party (TISZA) win | stake=1.28 | edge=-0.208 (3.3 std)
+2026-03-22 21:07:16,604 [INFO] src.agents.executor: [PAPER] BUY NO: Will TISZA – Respect and Freedom Party (TISZA) win | stake=1.28 | prob=0.447+/-0.064
+2026-03-22 21:07:16,766 [INFO] src.agents.risk: Risk APPROVED [SHORT]: Will Bitcoin dip to $50,000 by December 31, 2026? | stake=0.98 | edge=-0.168 (2.8 std)
+2026-03-22 21:07:16,768 [INFO] src.agents.executor: [PAPER] BUY NO: Will Bitcoin dip to $50,000 by December 31, 2026? | stake=0.98 | prob=0.447+/-0.061
+2026-03-22 21:07:16,914 [INFO] src.agents.risk: Risk APPROVED [SHORT]: Will the next Prime Minister of Hungary be Péter M | stake=1.75 | edge=-0.332 (2.6 std)
+2026-03-22 21:07:16,916 [INFO] src.agents.executor: [PAPER] BUY NO: Will the next Prime Minister of Hungary be Péter M | stake=1.75 | prob=0.303+/-0.130
+2026-03-22 21:07:24,381 [INFO] src.agents.orchestrator: Cycle complete: 0 exits, 109 opportunities, 109 signals, 10 approved, 99 denied | {'capital': 34.87, 'total_equity': 34.87, 'total_exposure': 15.13, 'open_positions': 10, 'closed_pnl': 0.0, 'return_pct': -30.25}
+
+--- Cycle Result ---
+  exits: 0
+  opportunities: 109
+  signals: 109
+  approved: 10
+  executed: 10
+  denied: 99
+  portfolio: {'capital': 34.87, 'total_equity': 34.87, 'total_exposure': 15.13, 'open_positions': 10, 'closed_pnl': 0.0, 'return_pct': -30.25}

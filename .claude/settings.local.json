@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest tests/ -v)",
+      "Bash(pip install:*)",
+      "WebFetch(domain:gamma-api.polymarket.com)",
+      "WebFetch(domain:clob.polymarket.com)",
+      "Bash(python3 main.py ingest --target 500)",
+      "Bash(python3:*)",
+      "Bash(curl -s \"https://clob.polymarket.com/prices-history?market=44804726753601178293652604511461891232965799888489574021036312274240304608626&interval=max&fidelity=1440\")",
+      "Bash(curl -s \"https://clob.polymarket.com/prices-history?market=92521021809725229530950645294457011414104609943506513130436173067911861043462&interval=max&fidelity=60\")",
+      "Bash(curl -s \"https://gamma-api.polymarket.com/markets?closed=true&limit=5&order=closedTime&ascending=false&tag=politics\")",
+      "Bash(curl -s \"https://gamma-api.polymarket.com/markets?closed=true&limit=3&order=closedTime&ascending=false\")",
+      "Bash(curl -s \"https://gamma-api.polymarket.com/markets?closed=true&limit=3&order=volume&ascending=false\")",
+      "Bash(curl -s \"https://gamma-api.polymarket.com/markets?closed=true&limit=5&category=Politics\")",
+      "Bash(curl -s \"https://gamma-api.polymarket.com/markets?closed=true&limit=1\")",
+      "Bash(curl -s \"https://gamma-api.polymarket.com/markets?closed=true&limit=1&order=volume&ascending=false\")",
+      "Bash(curl -s -m 10 \"https://gamma-api.polymarket.com/markets?closed=true&limit=3&tag=politics\")",
+      "Bash(crontab -l)",
+      "Bash(crontab -)",
+      "Bash(cat:*)",
+      "Bash(printf '# Polymarket paper trading — twice daily at 9:07 and 21:07\\\\n7 9,21 * * * /usr/bin/python3 main.py run >> logs/paper.log 2>&1\\\\n\\\\n# Polymarket validation — every Sunday at 10:13\\\\n13 10 * * 0 cd /home/nitro/Polymarket-Agent && /usr/bin/python3 main.py validate >> logs/validate.log 2>&1\\\\n')",
+      "Bash(crontab /tmp/polymarket_cron.txt)",
+      "Bash(/usr/bin/python3 main.py validate)",
+      "Bash(sqlite3 /home/nitro/Polymarket-Agent/data/polymarket.db \".tables\")",
+      "Bash(sqlite3 /home/nitro/Polymarket-Agent/data/polymarket.db \"SELECT COUNT\\(*\\) FROM paper_trades;\")",
+      "Bash(python:*)",
+      "Bash(sqlite3:*)"
+    ]
+  }
+}

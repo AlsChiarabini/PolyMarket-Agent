@@ -1,0 +1,47 @@
+Meglio! 68 trades, +1.4% return, profit factor 1.049 (sopra 1 = positivo marginalmente). Ma non statisticamente significativo (p=0.92). La calibration error è migliorata sui fold centrali (0.12) ma ancora alta
+  sull'ultimo.
+
+  I problemi:
+  - Win rate 23.5% — il modello perde spesso anche se guadagna nel totale
+  - Il fold 3 ha un drawdown del 20%
+  - avg_edge_std=14.79 è altissimo — suggerisce che il modello è molto sicuro ma sbaglia
+
+  Il vero collo di bottiglia è il avg_slippage=0.0 — stiamo usando un default di spread=0.02 e volume=5000 nel simulate_trading, che non riflette la realtà. Ma il problema principale è la calibrazione del
+  modello.
+
+  Facciamo un'analisi diversa — guardiamo se il prezzo da solo è un buon predittore e se il modello aggiunge valore rispetto al baseline:
+
+Resume this session with:
+claude --resume c82ac59c-f932-4729-b0f7-472f23482254
+
+da fare:   Settimana 1-2: un'occhiata veloce ogni tanto
+  tail -50 logs/paper.log      # vedi se sta tradando
+  tail -50 logs/validate.log   # vedi il report domenicale
+  Settimana 3-4: il report di validazione inizierà ad avere trade risolti. Quando ne ha >= 10, calcola significatività statistica.
+
+Dopo 4 settimane (circa 17 aprile)
+
+  Lanci la validazione finale:
+  python3 main.py validate
+
+  E prendi la decisione:
+
+  ┌────────────────────────────────────────┬───────────────────────────────────────────┐
+  │               Risultato                │                 Cosa fare                 │
+  ├────────────────────────────────────────┼───────────────────────────────────────────┤
+  │ PnL positivo, win rate > 50%, p < 0.05 │ Vai live con 50€ reali                    │
+  ├────────────────────────────────────────┼───────────────────────────────────────────┤
+  │ PnL positivo ma p > 0.05               │ Continua paper trading un'altra settimana │
+  ├────────────────────────────────────────┼───────────────────────────────────────────┤
+  │ PnL negativo                           │ Non andare live, il modello va rivisto    │
+  └────────────────────────────────────────┴───────────────────────────────────────────┘
+
+  Per andare live (se il modello è profittevole)
+
+  Dovrai:
+  1. Creare un wallet Polygon e depositare USDC
+  2. Ottenere API key da Polymarket (CLOB)
+  3. Configurare le credenziali in .env
+  4. Togliere PAPER_MODE dal config
+
+
